@@ -1,0 +1,6 @@
+Registry::NumberOfMoves[0]=0
+Registry::NumberOfMoves[1]=0
+Registry::NumberOfMoves[2]=0
+Registry::LevelsCompleted[0]=false
+Registry::LevelsCompleted[1]=false
+Registry::LevelsCompleted[2]=false
